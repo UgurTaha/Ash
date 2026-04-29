@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashborne Courier v0.8</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gameWrap">
+<canvas id="game" width="1280" height="720"></canvas>
+
+<div id="menu" class="overlay">
+  <div class="card">
+    <div class="kicker">Playable Prototype v0.8</div>
+    <h1>ASHBORNE<br>COURIER</h1>
+    <p>Kül yollarında mühürlü paketi taşı. Her teslimat bir sırdır.</p>
+    <button id="startBtn">Başla</button>
+  </div>
+</div>
+
+<div id="hub" class="overlay hidden">
+  <div class="card hubCard">
+    <div class="kicker">Courier Company</div>
+    <h1>KÜL BARAKASI</h1>
+    <p>Altın: <b id="goldText">0</b></p>
+    <div class="upgradeGrid">
+      <button id="upSpeed">Hız Lv. <span id="speedLv">0</span><small>25 altın</small></button>
+      <button id="upBag">Çanta Lv. <span id="bagLv">0</span><small>25 altın</small></button>
+      <button id="upStamina">Stamina Lv. <span id="staminaLv">0</span><small>25 altın</small></button>
+    </div>
+    <button id="runBtn">Teslimata Çık</button>
+  </div>
+</div>
+
+<div id="ui">
+  <div class="panel topLeft">
+    <div class="title">ASHBORNE COURIER</div>
+    <div id="objective">Başlamak için menüyü kullan.</div>
+  </div>
+  <div class="panel bars">
+    <span>CAN</span><div class="bar"><div id="hpBar"></div></div>
+    <span>STAMINA</span><div class="bar"><div id="stamBar"></div></div>
+    <span>PAKET</span><div class="bar"><div id="pkgBar"></div></div>
+    <span>SÜRE</span><div class="bar"><div id="timeBar"></div></div>
+  </div>
+  <canvas id="mini" width="180" height="120"></canvas>
+  <div id="dialogue" class="hidden"></div>
+  <div id="prompt"></div>
+  <div id="toast"></div>
+  <div id="result" class="hidden"></div>
+  <div class="controls">WASD hareket · Mouse yön · Sol tık saldırı · E etkileşim · Shift dash · H hub</div>
+</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
